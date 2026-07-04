@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水羽さかな - Mizuha Sakana | Illustration & Design</title>
+<meta name="description" content="イラストレーター／グラフィックデザイナー水羽さかなのサイトです。生誕イラスト、グッズ・Tシャツ、SNSアイコン、VTuber素材などを制作しています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Jost:wght@300;400&family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="header" id="site-header"></header>
+
+<!-- ヒーロー -->
+<section class="hero">
+  <div class="hero-deco" aria-hidden="true"><span></span><span class="sp"></span><span></span><span class="sp"></span><span></span><span></span><span class="sp"></span><span></span><span class="bub hb1"></span><span class="bub hb2"></span><span class="bub hb3"></span></div>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <h1 class="en-name">MIZUHA SAKANA</h1>
+      <p class="jp-name">水羽さかな</p>
+      <p class="role">ILLUSTRATION & DESIGN</p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <img src="images/hero.png" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- イラスト診断 -->
+<section class="section diagnosis-section">
+  <div class="wrap">
+    <div class="diagnosis-banner">
+      <!-- 自作バナーは images/banner-pc.png（PC用 1760×640）と
+           images/banner-sp.png（スマホ用 1080×920）を同名で上書きしてください -->
+      <a class="banner-link" href="order.html" aria-label="イラスト診断をはじめる">
+        <picture>
+          <source media="(max-width: 560px)" srcset="images/banner-sp.png">
+          <img src="images/banner-pc.png" alt="イラスト診断　あなたはどのタイプ？　質問に答えるだけで、ご依頼内容と参考価格の目安を整理できます。">
+        </picture>
+      </a>
+      <a class="btn btn-accent" href="order.html">診断をはじめる</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span><span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span>
+  </div>
+</div>
+
+<!-- 作品 -->
+<section class="section tint-pink">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Works</span>
+      <span class="jp">作品</span>
+    </div>
+    <div class="gallery" id="featured-gallery"></div>
+    <p class="more-link"><a class="btn" href="works.html">MORE</a></p>
+  </div>
+</section>
+
+<!-- 流れるテキスト帯 -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span><span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span>
+  </div>
+</div>
+
+<!-- プロフィール -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Profile</span>
+      <span class="jp">プロフィール</span>
+    </div>
+    <div class="profile" id="profile"></div>
+  </div>
+</section>
+
+<!-- お問い合わせ -->
+<section class="section tint-pink">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Contact</span>
+      <span class="jp">お問い合わせ</span>
+    </div>
+    <div class="contact-box">
+      <p>ご依頼・ご相談はメールからお気軽にどうぞ！</p>
+      <p class="reply" data-site="replyTime"></p>
+      <p class="reply-note" data-site="replyNote"></p>
+      <p class="status-pill" data-status hidden></p>
+      <div class="contact-actions">
+        <a class="btn btn-s btn-accent" data-mail href="#">メールで相談する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span><span>MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> MIZUHA SAKANA <em>♥</em> ILLUSTRATION <i class="fish-ico"></i> DESIGN <em>♥</em> </span>
+  </div>
+</div>
+
+<footer class="footer" id="site-footer"></footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
